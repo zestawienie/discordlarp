@@ -1,0 +1,16 @@
+{
+  "name": "larp-proxy-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "LARP Synchronization Proxy Server",
+  "main": "larp-proxy-server.js",
+  "scripts": {
+    "start": "node larp-proxy-server.js",
+    "dev": "node --watch larp-proxy-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.13.0",
+    "cors": "^2.8.5"
+  }
+}
